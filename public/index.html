@@ -3,86 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QCafe - A Cup Above the Rest</title>
+  <title>QCAFE — Qirox System Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/style.css" />
 </head>
 <body>
 
-  <nav class="navbar">
-    <div class="nav-container">
-      <div class="logo">
-        <span class="logo-icon">☕</span>
-        <span class="logo-text">QCafe</span>
+  <!-- SPLASH SCREEN -->
+  <div class="splash" id="splash">
+    <div class="splash-bg"></div>
+    <div class="splash-content">
+      <div class="splash-logo">
+        <svg class="splash-svg" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+          <text x="50%" y="78" text-anchor="middle" class="logo-svg-text">QCAFE</text>
+        </svg>
+        <div class="splash-sub">QIROX SYSTEM DEMO</div>
       </div>
-      <ul class="nav-links">
+      <div class="splash-bar">
+        <div class="splash-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <svg viewBox="0 0 200 48" class="nav-logo-svg" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="36" class="nav-logo-text">QCAFE</text>
+        </svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#menu">Menu</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="#menu" class="nav-cta">Order Now</a></li>
       </ul>
     </div>
   </nav>
 
+  <!-- HERO BANNER -->
   <section class="hero" id="home">
-    <div class="hero-content">
-      <p class="hero-tagline">Welcome to</p>
-      <h1 class="hero-title">QCafe</h1>
-      <p class="hero-subtitle">A Cup Above the Rest</p>
-      <p class="hero-description">
-        Handcrafted coffee, freshly baked pastries, and a warm atmosphere —
-        your perfect escape from the everyday.
-      </p>
-      <div class="hero-buttons">
-        <a href="#menu" class="btn btn-primary">Explore Menu</a>
-        <a href="#about" class="btn btn-secondary">Our Story</a>
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-glow glow1"></div>
+      <div class="hero-glow glow2"></div>
+      <div class="hero-circles">
+        <div class="hc hc1"></div>
+        <div class="hc hc2"></div>
+        <div class="hc hc3"></div>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="coffee-cup">
-        <div class="cup-body">
-          <div class="steam"></div>
-          <div class="steam steam2"></div>
-          <div class="steam steam3"></div>
-        </div>
+    <div class="hero-inner">
+      <div class="hero-badge">EST. 2020 &bull; QIROX SYSTEM</div>
+      <div class="hero-logo-wrap">
+        <svg viewBox="0 0 560 140" class="hero-main-logo" xmlns="http://www.w3.org/2000/svg">
+          <text x="50%" y="105" text-anchor="middle" class="hero-logo-text">QCAFE</text>
+        </svg>
       </div>
+      <p class="hero-tagline">Where Every Cup Tells a Story</p>
+      <p class="hero-desc">
+        Premium handcrafted coffee, artisan pastries, and an atmosphere<br/>
+        designed to elevate your everyday experience.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          <span>Explore Menu</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs"><span class="hs-n">50+</span><span class="hs-l">Blends</span></div>
+        <div class="hs-div"></div>
+        <div class="hs"><span class="hs-n">5K+</span><span class="hs-l">Customers</span></div>
+        <div class="hs-div"></div>
+        <div class="hs"><span class="hs-n">10+</span><span class="hs-l">Years</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
     </div>
   </section>
 
+  <!-- BANNER STRIP -->
+  <div class="banner-strip">
+    <div class="banner-track">
+      <span>PREMIUM COFFEE</span><span class="dot">◆</span>
+      <span>ARTISAN BLENDS</span><span class="dot">◆</span>
+      <span>FRESH DAILY</span><span class="dot">◆</span>
+      <span>QIROX SYSTEM</span><span class="dot">◆</span>
+      <span>PREMIUM COFFEE</span><span class="dot">◆</span>
+      <span>ARTISAN BLENDS</span><span class="dot">◆</span>
+      <span>FRESH DAILY</span><span class="dot">◆</span>
+      <span>QIROX SYSTEM</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
   <section class="features">
     <div class="container">
+      <div class="feat-header">
+        <div class="feat-line"></div>
+        <span class="feat-label">WHY QCAFE</span>
+        <div class="feat-line"></div>
+      </div>
       <div class="feature-grid">
         <div class="feature-card">
-          <span class="feature-icon">🌱</span>
+          <div class="fc-num">01</div>
+          <div class="fc-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l2 2 4-4"/></svg>
+          </div>
           <h3>Ethically Sourced</h3>
-          <p>Our beans are sourced from sustainable farms around the world.</p>
+          <p>Direct-trade beans from sustainable farms across Ethiopia, Colombia, and Brazil.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">👨‍🍳</span>
+          <div class="fc-num">02</div>
+          <div class="fc-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
           <h3>Expert Baristas</h3>
-          <p>Our team of skilled baristas crafts every cup with precision.</p>
+          <p>Our certified team crafts every cup with precision, passion, and years of expertise.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">🏠</span>
+          <div class="fc-num">03</div>
+          <div class="fc-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+          </div>
           <h3>Cozy Atmosphere</h3>
-          <p>A welcoming space for work, study, or relaxation.</p>
+          <p>A thoughtfully designed space that inspires creativity and calm conversation.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">🍞</span>
-          <h3>Fresh Daily</h3>
-          <p>Pastries and food baked fresh every morning.</p>
+          <div class="fc-num">04</div>
+          <div class="fc-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>Every ingredient selected for superior taste, freshness, and unmatched consistency.</p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- MENU -->
   <section class="menu-section" id="menu">
     <div class="container">
       <div class="section-header">
-        <h2>Our Menu</h2>
-        <p>Discover our carefully curated selection of coffees and bites</p>
+        <span class="section-label">WHAT WE SERVE</span>
+        <h2>Our <span class="accent">Menu</span></h2>
+        <p>Discover our carefully curated selection of premium coffees and artisan bites</p>
       </div>
       <div class="menu-tabs">
-        <button class="tab-btn active" data-category="all">All</button>
+        <button class="tab-btn active" data-category="all">All Items</button>
         <button class="tab-btn" data-category="hot">Hot Drinks</button>
         <button class="tab-btn" data-category="cold">Cold Drinks</button>
         <button class="tab-btn" data-category="food">Food</button>
@@ -93,80 +172,139 @@
     </div>
   </section>
 
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-bg">
+      <div class="promo-grain"></div>
+      <div class="promo-glow"></div>
+    </div>
+    <div class="container promo-inner">
+      <div class="promo-logo">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="50%" y="62" text-anchor="middle" class="promo-logo-text">QCAFE</text>
+        </svg>
+        <div class="promo-sub">QIROX SYSTEM DEMO</div>
+      </div>
+      <div class="promo-text">
+        <h2>Experience Coffee Like Never Before</h2>
+        <p>Join our loyalty program and get your 6th coffee free, every time.</p>
+        <a href="#contact" class="btn btn-light">Join Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
   <section class="about-section" id="about">
     <div class="container">
       <div class="about-grid">
-        <div class="about-text">
-          <h2>Our Story</h2>
-          <p>
-            QCafe was born from a simple passion — the belief that a great cup of coffee
-            can transform your day. Founded by coffee enthusiasts who wanted to bring
-            the world's finest beans to your neighborhood, we've built a space where
-            community and craft come together.
-          </p>
-          <p>
-            Every drink we serve is a reflection of our commitment to quality, sustainability,
-            and the art of coffee-making. From our single-origin espressos to our house-blend
-            lattes, each cup is made with intention and care.
-          </p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-number">50+</span>
-              <span class="stat-label">Coffee Origins</span>
+        <div class="about-visual">
+          <div class="about-art">
+            <div class="aa-bg"></div>
+            <div class="aa-cup">
+              <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" class="aa-cup-svg">
+                <defs>
+                  <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#c9a96e"/>
+                    <stop offset="100%" style="stop-color:#8b6914"/>
+                  </linearGradient>
+                </defs>
+                <path d="M40 80 Q38 160 50 180 Q100 200 150 180 Q162 160 160 80 Z" fill="url(#cupGrad)" opacity="0.9"/>
+                <path d="M40 80 Q100 95 160 80" stroke="#e8c17e" stroke-width="3" fill="none"/>
+                <ellipse cx="100" cy="80" rx="60" ry="18" fill="#d4a84b"/>
+                <ellipse cx="100" cy="80" rx="50" ry="13" fill="#1a1a1a" opacity="0.6"/>
+                <path d="M160 100 Q185 100 185 130 Q185 160 160 160" stroke="#c9a96e" stroke-width="10" fill="none" stroke-linecap="round"/>
+                <path d="M85 20 Q82 5 85 0 Q90 -5 88 10 Q86 25 88 40" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.4"/>
+                <path d="M100 15 Q97 0 100 -5 Q105 -10 103 5 Q101 20 103 35" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.4"/>
+                <path d="M115 20 Q112 5 115 0 Q120 -5 118 10 Q116 25 118 40" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.4"/>
+                <rect x="30" y="185" width="140" height="8" rx="4" fill="#8b6914" opacity="0.6"/>
+              </svg>
             </div>
-            <div class="stat">
-              <span class="stat-number">5K+</span>
-              <span class="stat-label">Happy Customers</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">10+</span>
-              <span class="stat-label">Years of Craft</span>
+            <div class="aa-badge">
+              <div class="aa-badge-inner">
+                <svg viewBox="0 0 80 30" xmlns="http://www.w3.org/2000/svg">
+                  <text x="50%" y="22" text-anchor="middle" class="aa-badge-text">QCAFE</text>
+                </svg>
+              </div>
             </div>
           </div>
         </div>
-        <div class="about-visual">
-          <div class="about-card">
-            <div class="about-card-inner">
-              <p class="quote">"Coffee is a language in itself."</p>
-              <p class="quote-author">— Jackie Chan</p>
+        <div class="about-text">
+          <span class="section-label">OUR STORY</span>
+          <h2>Crafted with <span class="accent">Passion</span></h2>
+          <p>
+            QCAFE was born from a simple belief — that a perfect cup of coffee is an art form.
+            Since 2020, we've been sourcing the world's finest beans and pairing them with
+            extraordinary skill to create experiences that transcend the ordinary.
+          </p>
+          <p>
+            Part of the Qirox System family, QCAFE brings together technology and tradition —
+            a smart café experience rooted in genuine hospitality and uncompromising quality.
+          </p>
+          <div class="about-feats">
+            <div class="af">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+              <span>Single-origin specialty beans</span>
+            </div>
+            <div class="af">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+              <span>Small-batch roasting on premises</span>
+            </div>
+            <div class="af">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+              <span>Trained baristas, SCA certified</span>
+            </div>
+            <div class="af">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+              <span>Sustainable packaging & operations</span>
             </div>
           </div>
+          <a href="#menu" class="btn btn-primary">View Our Menu</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section class="contact-section" id="contact">
     <div class="container">
       <div class="section-header">
-        <h2>Find Us</h2>
-        <p>Come visit us or get in touch</p>
+        <span class="section-label">REACH US</span>
+        <h2>Find <span class="accent">QCAFE</span></h2>
+        <p>We'd love to see you. Come in or reach out anytime.</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info">
           <div class="contact-item">
-            <span class="contact-icon">📍</span>
+            <div class="ci-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
             <div>
               <h4>Address</h4>
               <p>123 Coffee Lane, Brew District<br/>City, ST 10001</p>
             </div>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">🕐</span>
+            <div class="ci-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
             <div>
               <h4>Hours</h4>
-              <p>Monday – Friday: 7am – 8pm<br/>Saturday – Sunday: 8am – 9pm</p>
+              <p>Mon – Fri: 7:00 AM – 8:00 PM<br/>Sat – Sun: 8:00 AM – 9:00 PM</p>
             </div>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">📞</span>
+            <div class="ci-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.35 12 19.79 19.79 0 011.28 3.38 2 2 0 013.26 1.21h3a2 2 0 012 1.72c.13 1 .37 1.97.71 2.91a2 2 0 01-.45 2.11L7.09 9a16 16 0 006.29 6.29l.86-.86a2 2 0 012.11-.45 12.84 12.84 0 002.91.71A2 2 0 0122 16.92z"/></svg>
+            </div>
             <div>
               <h4>Phone</h4>
               <p>+1 (555) 234-5678</p>
             </div>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">✉️</span>
+            <div class="ci-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
             <div>
               <h4>Email</h4>
               <p>hello@qcafe.com</p>
@@ -175,39 +313,77 @@
         </div>
         <div class="contact-form-wrapper">
           <form class="contact-form" id="contactForm">
-            <h3>Send us a message</h3>
-            <div class="form-group">
-              <input type="text" placeholder="Your Name" required />
+            <div class="cf-header">
+              <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" class="cf-logo">
+                <text x="0" y="30" class="cf-logo-text">QCAFE</text>
+              </svg>
+              <p>Send us a message</p>
             </div>
             <div class="form-group">
-              <input type="email" placeholder="Your Email" required />
+              <label>Your Name</label>
+              <input type="text" placeholder="John Doe" required />
             </div>
             <div class="form-group">
-              <textarea placeholder="Your Message" rows="4" required></textarea>
+              <label>Email Address</label>
+              <input type="email" placeholder="you@example.com" required />
             </div>
-            <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-success" id="formSuccess" style="display:none;">Thanks! We'll be in touch soon.</p>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell us something..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-success" id="formSuccess" style="display:none;">Message sent! We'll be in touch shortly.</p>
           </form>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <span class="logo-icon">☕</span>
-          <span class="logo-text">QCafe</span>
+    <div class="footer-top">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg viewBox="0 0 240 56" class="footer-logo-svg" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="42" class="footer-logo-text">QCAFE</text>
+          </svg>
+          <p class="footer-sub">QIROX SYSTEM DEMO</p>
+          <p class="footer-desc">Premium coffee experience powered by Qirox.</p>
         </div>
-        <p class="footer-tagline">A Cup Above the Rest</p>
-        <div class="footer-links">
-          <a href="#home">Home</a>
-          <a href="#menu">Menu</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
         </div>
-        <p class="footer-copy">&copy; 2026 QCafe. All rights reserved.</p>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li>123 Coffee Lane</li>
+            <li>hello@qcafe.com</li>
+            <li>+1 (555) 234-5678</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Hours</h5>
+          <ul>
+            <li>Mon–Fri: 7am – 8pm</li>
+            <li>Sat–Sun: 8am – 9pm</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 QCAFE &mdash; Qirox System. All rights reserved.</p>
+        <div class="footer-bottom-logo">
+          <svg viewBox="0 0 100 28" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="22" class="footer-mini-text">QCAFE</text>
+          </svg>
+        </div>
       </div>
     </div>
   </footer>
