@@ -4,6 +4,7 @@ expertMode = true
 
 [nix]
 channel = "stable-25_05"
+packages = ["unzip"]
 
 [workflows]
 runButton = "Project"
@@ -21,13 +22,13 @@ args = "Start application"
 name = "Start application"
 author = "agent"
 
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "node server.js"
-waitForPort = 5000
-
 [workflows.workflow.metadata]
 outputType = "webview"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run dev"
+waitForPort = 5000
 
 [[ports]]
 localPort = 5000
@@ -36,3 +37,19 @@ externalPort = 80
 [deployment]
 deploymentTarget = "autoscale"
 run = ["node", "server.js"]
+
+[userenv]
+
+[userenv.shared]
+SMTP_HOST = "mail.smtp2go.com"
+SMTP_PORT = "587"
+NOTIFICATION_EMAIL = "noreply@qcafe.com"
+SMTP_USER = "qcafe"
+SMTP_FROM = "noreply@qcafe.com"
+VAPID_PUBLIC_KEY = "BLSPrcCPmuaeZtLfhDof5Lz7CSzLke9R_DcmawCvNzlL4792Bav5wNjIzGQ1DrvprAuE2csWTWbGT_ykTFuq_D0"
+VAPID_SUBJECT = "mailto:admin@qcafe.com"
+SMTP_PASS = "CLUNY123cafe"
+SMTP2GO_API_KEY = "api-B90C9CEECC6D49DA8A7B448FD8E6A140"
+VAPID_PRIVATE_KEY = "o38iz7uEbh_Gq92Dz1RwCXOjQ4t4LRaeIPrD4JSz_JQ"
+NODE_ENV = "development"
+MONGODB_URI = "mongodb+srv://Vercel-Admin-qiroxcafe:ASDqwe123@qiroxcafe.j8ukhq5.mongodb.net/?appName=qiroxcafe"
