@@ -2,6 +2,7 @@ import { useLocation } from "wouter";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import qcafeLogo from "@assets/qcafe-logo-customer.svg";
+import splashBg from "@assets/splash-background.png";
 import ButtonPourAnimation from "@/components/button-pour-animation";
 import { ChevronLeft } from "lucide-react";
 
@@ -32,12 +33,16 @@ export default function SplashScreen() {
   if (shouldShow === false) return null;
 
   return (
-    <div className="fixed inset-0 bg-[#233230] flex items-center justify-center z-50 overflow-hidden font-ibm-arabic">
-      {/* Background Decorative Elements */}
-      <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-white rounded-full blur-[120px]" />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-[#B58B5A] rounded-full blur-[120px]" />
-      </div>
+    <div className="fixed inset-0 flex items-center justify-center z-50 overflow-hidden font-ibm-arabic">
+      {/* Background Image */}
+      <img
+        src={splashBg}
+        alt=""
+        className="absolute inset-0 w-full h-full object-cover"
+        draggable={false}
+      />
+      {/* Dark overlay for readability */}
+      <div className="absolute inset-0 bg-black/50" />
 
       <AnimatePresence>
         {loading && (
